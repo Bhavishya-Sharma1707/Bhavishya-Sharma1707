@@ -1,21 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
-<defs><linearGradient id="bg"><stop stop-color="#08090b"/><stop offset="1" stop-color="#31070d"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern></defs>
-<rect width="1200" height="320" rx="18" fill="url(#bg)"/><rect width="1200" height="320" rx="18" fill="url(#grid)"/>
-<path d="M0 0H430L330 320H0Z" fill="#e11d48" opacity=".1"/><path d="M0 310H1200" stroke="#e11d48" stroke-width="8"/>
-<g transform="translate(57 24)">
-<circle cx="144" cy="136" r="125" fill="none" stroke="#e11d48" stroke-width="3" stroke-dasharray="10 10" opacity=".65"/>
-<circle cx="67" cy="65" r="34" fill="#08090b" stroke="#f5f5f5" stroke-width="5"/><circle cx="220" cy="65" r="34" fill="#08090b" stroke="#f5f5f5" stroke-width="5"/>
-<path d="M144 37C211 37 253 84 253 146C253 209 208 248 144 248C80 248 35 209 35 146C35 84 77 37 144 37Z" fill="#f5f5f5"/>
-<path d="M57 104Q91 81 125 119L117 151Q88 187 60 159Q44 134 57 104Z M231 104Q197 81 163 119L171 151Q200 187 228 159Q244 134 231 104Z" fill="#101115"/>
-<path d="M70 120L111 132L105 141L73 132Z M218 120L177 132L183 141L215 132Z" fill="#e11d48"/>
-<path d="M130 176Q144 167 158 176L144 188Z" fill="#111"/><path d="M144 188V201M144 201Q131 212 119 201M144 201Q157 212 169 201" stroke="#111" stroke-width="4" fill="none" stroke-linecap="round"/>
-<path d="M41 220L65 271H223L247 220L195 240H93Z" fill="#111" stroke="#e11d48" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="218" viewBox="0 0 1080 218" role="img" aria-labelledby="title desc">
+<title id="title">Snowbound Panda — Bhavishya's lab</title>
+<desc id="desc">An original illustration of a panda in a straw hat sitting in a snowy forest; animated snow and rotating messages about building and experimenting.</desc>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111318"/><stop offset=".65" stop-color="#1a242e"/><stop offset="1" stop-color="#141a22"/></linearGradient>
+ <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a7b1bc" stop-opacity=".65"/><stop offset="1" stop-color="#4c6375" stop-opacity=".15"/></linearGradient>
+ <linearGradient id="hat" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d7c4a2"/><stop offset="1" stop-color="#9a815d"/></linearGradient>
+ <clipPath id="frame"><rect x="1" y="1" width="1078" height="216" rx="18"/></clipPath>
+ <clipPath id="scene"><rect x="0" y="0" width="268" height="218"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="1080" height="218" fill="url(#sky)"/>
+ <path d="M0 157Q140 122 268 158T552 151T822 160T1080 146V218H0Z" fill="#80a6bf" opacity=".035"/>
+ <path d="M0 169Q170 151 318 185T611 175T843 193T1080 168V218H0Z" fill="#eceef0" opacity=".022"/>
+ <path d="M268 28V190" stroke="#80a6bf" stroke-opacity=".25"/>
+ <g clip-path="url(#scene)">
+  <circle cx="181" cy="54" r="53" fill="#80a6bf" opacity=".07"/>
+  <circle cx="181" cy="54" r="35" fill="#eceef0" opacity=".09"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M23 184Q32 120 42 64V11M39 75L17 45M42 62L72 24M32 116L6 91M38 88L65 60M65 60L91 47" stroke="#718493" stroke-width="4" opacity=".62"/>
+   <path d="M23 178Q28 135 34 109M42 64L73 25M42 12L34 5M17 45L10 39M65 60L90 48" stroke="#dbe1e6" stroke-width="2" opacity=".46"/>
+   <path d="M236 191L228 111L231 14M230 55L207 32M230 79L258 50M228 117L203 99M236 146L263 124" stroke="#718493" stroke-width="4" opacity=".60"/>
+   <path d="M230 15L230 5M231 78L258 51M228 117L204 99M236 146L258 128" stroke="#dbe1e6" stroke-width="2" opacity=".44"/>
+  </g>
+  <path d="M0 175Q45 164 82 183T151 181T219 175Q244 167 268 180V218H0Z" fill="#a7b1bc" opacity=".28"/>
+  <path d="M0 196Q60 176 116 198T268 192V218H0Z" fill="#dce4eb" opacity=".35"/>
+  <ellipse cx="136" cy="190" rx="62" ry="12" fill="#111318" opacity=".45"/>
+  <!-- Original compact panda mascot -->
+  <g transform="translate(79 47)">
+   <ellipse cx="57" cy="108" rx="44" ry="45" fill="#23272f"/>
+   <ellipse cx="57" cy="111" rx="29" ry="39" fill="#dfe4e8"/>
+   <ellipse cx="24" cy="111" rx="17" ry="31" transform="rotate(22 24 111)" fill="#111318"/>
+   <ellipse cx="90" cy="111" rx="17" ry="31" transform="rotate(-22 90 111)" fill="#111318"/>
+   <ellipse cx="30" cy="141" rx="23" ry="12" fill="#111318"/>
+   <ellipse cx="85" cy="141" rx="23" ry="12" fill="#111318"/>
+   <circle cx="18" cy="33" r="17" fill="#111318"/>
+   <circle cx="96" cy="33" r="17" fill="#111318"/>
+   <ellipse cx="57" cy="56" rx="49" ry="42" fill="#eceef0"/>
+   <ellipse cx="36" cy="54" rx="14" ry="17" transform="rotate(26 36 54)" fill="#1e2229"/>
+   <ellipse cx="78" cy="54" rx="14" ry="17" transform="rotate(-26 78 54)" fill="#1e2229"/>
+   <g fill="#eceef0">
+    <circle cx="40" cy="51" r="3.1"/><circle cx="74" cy="51" r="3.1"/>
+    <animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;.76;.79;.82;1" dur="5.8s" repeatCount="indefinite"/>
+   </g>
+   <path d="M50 66Q57 61 64 66L57 72Z" fill="#111318"/>
+   <path d="M57 72V76Q51 81 46 77M57 76Q63 81 68 77" fill="none" stroke="#111318" stroke-width="2.2" stroke-linecap="round"/>
+   <!-- woven conical straw hat -->
+   <path d="M8 28Q19 11 39 2L57 -8L81 5Q99 16 106 28Z" fill="url(#hat)" stroke="#b9a17c" stroke-width="1.3"/>
+   <path d="M57 -7L37 25M57 -7L75 25M57 -7V26M20 18Q57 10 94 18M14 24Q57 16 101 24" fill="none" stroke="#736149" stroke-opacity=".42" stroke-width="1.15"/>
+   <ellipse cx="57" cy="28" rx="53" ry="7" fill="#b9a17c"/>
+   <path d="M6 29Q57 37 108 29" fill="none" stroke="#74634b" stroke-width="2" opacity=".8"/>
+  </g>
+  <g fill="#eceef0">
+   <circle cx="16" cy="18" r="2" opacity=".5"><animateTransform attributeName="transform" type="translate" values="0 -26;20 210" dur="9s" begin="-3s" repeatCount="indefinite"/></circle>
+   <circle cx="74" cy="8" r="2.8" opacity=".5"><animateTransform attributeName="transform" type="translate" values="0 -32;26 215" dur="12s" begin="-7s" repeatCount="indefinite"/></circle>
+   <circle cx="175" cy="20" r="2" opacity=".65"><animateTransform attributeName="transform" type="translate" values="0 -38;-12 208" dur="10s" begin="-6s" repeatCount="indefinite"/></circle>
+   <circle cx="224" cy="-2" r="2.1" opacity=".55"><animateTransform attributeName="transform" type="translate" values="0 0;-18 226" dur="13s" begin="-3s" repeatCount="indefinite"/></circle>
+   <circle cx="118" cy="-4" r="1.4" opacity=".7"><animateTransform attributeName="transform" type="translate" values="0 0;20 228" dur="8s" begin="-5s" repeatCount="indefinite"/></circle>
+   <circle cx="250" cy="37" r="1.5" opacity=".46"/><circle cx="100" cy="34" r="1.9" opacity=".5"/><circle cx="53" cy="140" r="1.6" opacity=".5"/>
+  </g>
+ </g>
+ <g font-family="Consolas, 'Liberation Mono', monospace">
+  <circle cx="303" cy="43" r="4.8" fill="#80a6bf"/>
+  <text x="316" y="48" font-size="14" letter-spacing="2.3" font-weight="bold" fill="#a7b1bc">CURRENT STATUS</text>
+  <text x="1037" y="48" text-anchor="end" font-size="13" letter-spacing="1" fill="#b9a17c">EXPERIMENTING</text>
+  <path d="M300 63H1037" stroke="#80a6bf" stroke-opacity=".18"/>
+  <g font-size="27" fill="#eceef0" font-weight="bold">
+   <g opacity="1"><text x="300" y="108">What if this actually worked?</text><animate attributeName="opacity" values="1;1;0;0;0;1" keyTimes="0;.30;.333;.66;.97;1" dur="13.5s" repeatCount="indefinite"/></g>
+   <g opacity="0"><text x="300" y="108">One idea. Eight versions later.</text><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.32;.35;.63;.666;1" dur="13.5s" repeatCount="indefinite"/></g>
+   <g opacity="0"><text x="300" y="108">Too curious to leave it alone.</text><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.65;.68;.97;1" dur="13.5s" repeatCount="indefinite"/></g>
+  </g>
+  <text x="301" y="144" font-size="17" letter-spacing="1.2" fill="#80a6bf">Build. Break. Repeat.</text>
+  <text x="301" y="181" font-size="14" fill="#b9a17c">DATA SCIENCE</text><circle cx="415" cy="176" r="2" fill="#a7b1bc"/>
+  <text x="430" y="181" font-size="14" fill="#a7b1bc">VIT CHENNAI</text>
+  <text x="1037" y="181" text-anchor="end" font-size="13" fill="#a7b1bc">WINTER LAB / 01</text>
+ </g>
+ <path d="M0 217H1080" stroke="#b9a17c" stroke-opacity=".75" stroke-width="3"/>
 </g>
-<g font-family="Consolas,Monaco,monospace" fill="#fff">
-<text x="360" y="68" font-size="15" letter-spacing="4" fill="#fb7185">/ / THE PANDA PROJECT</text>
-<text x="355" y="136" font-size="49" font-weight="bold" letter-spacing="-2">BHAVISHYA SHARMA</text>
-<text x="360" y="179" font-size="24" font-weight="bold" fill="#f87171">BUILD. BREAK. REPEAT.</text>
-<path d="M360 197H1110" stroke="#e11d48" stroke-width="2"/>
-<text x="360" y="231" font-size="17" fill="#d4d4d8">DATA SCIENCE / VIT CHENNAI</text>
-<text x="360" y="263" font-size="15" fill="#a1a1aa">AI  •  COMPUTER VISION  •  HARDWARE  •  INTERACTIVE APPS</text>
-</g></svg>
+<rect x="1" y="1" width="1078" height="216" rx="18" fill="none" stroke="#596878" stroke-opacity=".65"/>
+</svg>

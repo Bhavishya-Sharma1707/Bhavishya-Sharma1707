@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs><linearGradient id="bg"><stop stop-color="#08090b"/><stop offset="1" stop-color="#31070d"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern></defs>
+<rect width="1200" height="320" rx="18" fill="url(#bg)"/><rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+<path d="M0 0H430L330 320H0Z" fill="#e11d48" opacity=".1"/><path d="M0 310H1200" stroke="#e11d48" stroke-width="8"/>
+<g transform="translate(57 24)">
+<circle cx="144" cy="136" r="125" fill="none" stroke="#e11d48" stroke-width="3" stroke-dasharray="10 10" opacity=".65"/>
+<circle cx="67" cy="65" r="34" fill="#08090b" stroke="#f5f5f5" stroke-width="5"/><circle cx="220" cy="65" r="34" fill="#08090b" stroke="#f5f5f5" stroke-width="5"/>
+<path d="M144 37C211 37 253 84 253 146C253 209 208 248 144 248C80 248 35 209 35 146C35 84 77 37 144 37Z" fill="#f5f5f5"/>
+<path d="M57 104Q91 81 125 119L117 151Q88 187 60 159Q44 134 57 104Z M231 104Q197 81 163 119L171 151Q200 187 228 159Q244 134 231 104Z" fill="#101115"/>
+<path d="M70 120L111 132L105 141L73 132Z M218 120L177 132L183 141L215 132Z" fill="#e11d48"/>
+<path d="M130 176Q144 167 158 176L144 188Z" fill="#111"/><path d="M144 188V201M144 201Q131 212 119 201M144 201Q157 212 169 201" stroke="#111" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M41 220L65 271H223L247 220L195 240H93Z" fill="#111" stroke="#e11d48" stroke-width="3"/>
+</g>
+<g font-family="Consolas,Monaco,monospace" fill="#fff">
+<text x="360" y="68" font-size="15" letter-spacing="4" fill="#fb7185">/ / THE PANDA PROJECT</text>
+<text x="355" y="136" font-size="49" font-weight="bold" letter-spacing="-2">BHAVISHYA SHARMA</text>
+<text x="360" y="179" font-size="24" font-weight="bold" fill="#f87171">BUILD. BREAK. REPEAT.</text>
+<path d="M360 197H1110" stroke="#e11d48" stroke-width="2"/>
+<text x="360" y="231" font-size="17" fill="#d4d4d8">DATA SCIENCE / VIT CHENNAI</text>
+<text x="360" y="263" font-size="15" fill="#a1a1aa">AI  •  COMPUTER VISION  •  HARDWARE  •  INTERACTIVE APPS</text>
+</g></svg>

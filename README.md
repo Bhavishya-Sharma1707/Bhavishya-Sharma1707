@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Bhavishya! 🐼</h1>
 
 <p align="center">
-  <img width="100%" src="./panda-banner.svg" alt="Snowbound panda — currently experimenting. Build. Break. Repeat." />
+  <img width="100%" src="./panda-banner.svg" alt="Pixel-art panda with a laptop in a snowy forest — experimenting…" />
 </p>
 
 I'm a **Data Science student at VIT Chennai**. I like meddling with cool things to make even cooler things.
